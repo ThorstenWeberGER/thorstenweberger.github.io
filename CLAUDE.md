@@ -15,30 +15,36 @@ The design source also lives in the private `ThorstenWeberGER/homepages` repo
 ## Adding a new project
 
 Projects are cards in the `#projects` section of `site/index.html`, in one of
-two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & SIDE PROJECTS".
+two `ul.cards` groups: "Data and analytics engineering" or "Tools and side projects".
 
 1. Read the target repo's `README.md` to learn what it does, the stack, and
    whether it has a live demo.
-2. Add a card at the top of the matching group, copying an existing card:
+2. Add a card at the end of the matching group, copying an existing card:
 
 ```html
-<div class="card">
-  <h3 class="h3">Project title</h3>
-  <p>
-    Two or three short sentences: what the project does and why it matters.
-  </p>
-  <p class="card-stack">Tool A · Tool B · Tool C</p>
-  <p class="card-links"><a href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">Code on GitHub →</a></p>
-</div>
+<li class="card">
+  <div class="pic mount pict" aria-hidden="true">
+    <svg viewBox="0 0 448 150" focusable="false">
+      <!-- pictogram, see step 3 -->
+    </svg>
+  </div>
+  <div class="txt">
+    <a class="slug" href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">REPO<span class="sr"> on GitHub</span></a>
+    <h4 class="what">Project title</h4>
+    <p class="desc">Two or three short sentences: what the project does and why it matters.</p>
+    <p class="stack">Tool A · Tool B · Tool C</p>
+    <!-- optional live link: <p class="more"><a href="URL" target="_blank" rel="noopener">Play it live →</a></p> -->
+  </div>
+</li>
 ```
 
-3. Add a pictogram as the card's first child, before the `<h3>`: an inline
-   `<svg class="card-pic" viewBox="0 0 448 150" aria-hidden="true" focusable="false">`.
-   Draw the project's main artifact from its README hero banner as a flat
-   line drawing: `#14171c` 2px strokes, white fills, one element in blue
-   `#3659d9`. Labels are `<text>` (IBM Plex Mono via `.card-pic text`) and
-   use real names from the repo. Copy an existing card's SVG as a start.
-4. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
+3. Draw the pictogram: the project's main artifact from its README hero banner
+   as a flat line drawing in the 448x150 viewBox. `#161a26` 2px strokes, white
+   fills, one element in wire blue `#7aa2f7`. Labels are `<text>` (B612 Mono
+   via `.pict text`) and use real names from the repo. Copy an existing
+   card's SVG as a start.
+4. Add the repo to the "Repositories" list in the footer.
+5. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
 
 ## Writing style for page copy
 

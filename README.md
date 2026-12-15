@@ -21,20 +21,18 @@ python3 -m http.server 8000 --directory site
 
 ## Structure
 
-- `site/index.html`: the whole page (about, experience, GitHub projects, skills, contact)
-- `site/styles.css`, `site/script.js`: design and scroll/menu behaviour
+- `site/index.html`: the whole page (about, work projects, GitHub projects, skills, contact). Each GitHub project card holds an inline SVG pictogram.
+- `site/styles.css`: the design, drawn like a schematic sheet (graph paper, a wire down the left margin)
+- `site/script.js`: underlines the nav link of the section in view
 - `site/fonts/`: self-hosted fonts, so visitors' IPs do not go to Google (licenses in `site/fonts/OFL-*.txt`)
 - `site/404.html`: shown for old or unknown URLs, links back home
 
-## Bring back the CV buttons
+## Add a CV button
 
-The CV download buttons stay off the page until a PDF exists. To bring them back, add `site/assets/cv.pdf` and put these back into `site/index.html`:
+The CV download button stays off the page until a PDF exists. To add it, put the PDF at `site/assets/cv.pdf` and add this button to the `.buttons` row in the contact band of `site/index.html`:
 
 ```html
-<!-- in the header, after </nav> -->
-<a href="assets/cv.pdf" class="btn-solid" download>CV</a>
-<!-- in the contact callout, after the contact-box div -->
-<a href="assets/cv.pdf" class="btn-solid" download>DOWNLOAD CV</a>
+<a class="btn ghost" href="assets/cv.pdf" download>Download CV</a>
 ```
 
 ## History
