@@ -12,103 +12,76 @@
   build step and no third-party requests. The right side is the real page
   (docs/images/homepage.png, the Projects section), not a mock-up.
 
-  Colours come from the site itself (site/styles.css): blue = the accent,
-  pale blue = accent-soft, square corners like the page. Display font is the
-  site's own Archivo, loaded from site/fonts/.
+  Look and fonts come from the site itself (site/styles.css, site/fonts/):
+  paper ground, graph paper, a blue wire tapping into the heading, Barlow
+  Condensed for display, Barlow for text, B612 Mono for the chips.
 -->
 <style>
-  @font-face {
-    font-family: "Archivo";
-    font-weight: 500 900;
-    src: url("../site/fonts/archivo-latin.woff2") format("woff2");
-  }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../site/fonts/barlow-condensed-700.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("../site/fonts/barlow-condensed-600.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 400; src: url("../site/fonts/barlow-400.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 500; src: url("../site/fonts/barlow-500.woff2") format("woff2"); }
+  @font-face { font-family: "B612 Mono"; font-weight: 400; src: url("../site/fonts/b612-mono-400.woff2") format("woff2"); }
+  @font-face { font-family: "B612 Mono"; font-weight: 700; src: url("../site/fonts/b612-mono-700.woff2") format("woff2"); }
   :root {
-    --ground: #0b0e14;
-    --ink: #e6e9ef;
-    --ink-soft: #a3acbb;
-    --line: #283041;
-    --blue: #3659d9;
-    --blue-bright: #6f8cf5;
-    --blue-soft: #dde4fb;
+    --paper: #f3f5f7; --paper2: #e7ebf2; --ink: #161a26; --ink2: #4a5266; --rule: #b3bacb;
+    --wire: #7aa2f7; --wire-text: #3d59a1; --tint: #7aa2f721;
+    --grid: #7aa2f72b; --grid-bold: #7aa2f757; --hatch: #161a261f;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { width: 1200px; height: 420px; }
-  body {
-    font-family: "Inter", "Segoe UI", sans-serif;
-    color: var(--ink);
-    -webkit-font-smoothing: antialiased;
-    background:
-      radial-gradient(640px 420px at 82% 44%, rgba(54,89,217,.30) 0%, rgba(54,89,217,0) 66%),
-      radial-gradient(460px 300px at 100% 100%, rgba(111,140,245,.16) 0%, rgba(111,140,245,0) 70%),
-      radial-gradient(520px 360px at 4% 8%, rgba(221,228,251,.06) 0%, rgba(221,228,251,0) 70%),
-      linear-gradient(135deg, #07090e 0%, #0b0e14 55%, #0e1220 100%);
+  body { font-family: "Barlow", sans-serif; color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+  .banner { position: relative; width: 1200px; height: 420px; overflow: hidden; }
+  .ruler {
+    position: absolute; top: 0; left: 0; right: 0; height: 12px; border-bottom: 1px solid var(--rule);
+    background-image: linear-gradient(90deg, var(--ink) 1px, transparent 1px), linear-gradient(90deg, var(--ink2) 1px, transparent 1px);
+    background-size: 80px 12px, 8px 5px; background-repeat: repeat-x;
   }
-  .banner {
-    width: 1200px; height: 420px; position: relative; overflow: hidden;
-    display: grid; grid-template-columns: 560px 1fr; align-items: center;
-    padding-left: 60px;
-  }
-  /* faint square grid, the page has square corners everywhere */
-  .banner::before {
-    content: ""; position: absolute; inset: 0;
+  /* graph paper on the right half, under the page screenshot */
+  .paper {
+    position: absolute; top: 13px; bottom: 0; left: 600px; right: 0; border-left: 1.5px solid var(--ink);
     background-image:
-      linear-gradient(rgba(230,233,239,.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(230,233,239,.06) 1px, transparent 1px);
-    background-size: 32px 32px;
-    mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 48%);
-    -webkit-mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 48%);
+      linear-gradient(var(--grid-bold) 1px, transparent 1px), linear-gradient(90deg, var(--grid-bold) 1px, transparent 1px),
+      linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 50px 50px, 50px 50px, 10px 10px, 10px 10px;
   }
-  .copy { position: relative; z-index: 2; max-width: 520px; }
-  .eyebrow {
-    display: inline-flex; align-items: center; gap: 9px;
-    font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
-    color: var(--blue-bright);
-    background: rgba(54,89,217,.14);
-    border: 1px solid rgba(111,140,245,.45);
-    border-radius: 999px; padding: 7px 15px 7px 11px; margin-bottom: 18px;
-  }
-  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue-bright); box-shadow: 0 0 9px var(--blue-bright); }
+  /* the wire down the left margin, ending in a ground symbol */
+  .bus { position: absolute; left: 40px; top: 13px; bottom: 34px; border-left: 2px solid var(--wire); }
+  .bus-top { position: absolute; left: 36px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--wire); }
+  .gnd { position: absolute; left: 31px; bottom: 20px; width: 20px; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+  .gnd span { display: block; border-top: 2px solid var(--wire); }
+  .copy { position: absolute; left: 80px; top: 52px; width: 540px; }
+  .lbl { font: 600 14px "Barlow Condensed", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2); }
   h1 {
-    font-family: "Archivo", "Inter", sans-serif; font-weight: 900;
-    font-size: 64px; line-height: .95; letter-spacing: .01em; text-transform: uppercase;
-    color: #f5f7fb;
+    position: relative; margin-top: 10px;
+    font: 700 66px/.92 "Barlow Condensed", sans-serif; text-transform: uppercase; white-space: nowrap;
   }
-  h1 span { color: var(--blue-bright); }
-  .tagline { margin-top: 14px; font-size: 25px; line-height: 1.25; font-weight: 500; color: var(--ink); letter-spacing: -.2px; }
-  .tagline em { font-style: normal; color: var(--blue-soft); }
-  .sub { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); max-width: 470px; }
-  .sub code {
-    font-family: "JetBrains Mono", Consolas, monospace; font-size: 14px; color: var(--blue-soft);
-    background: rgba(54,89,217,.18); padding: 1px 5px; border-radius: 4px;
-  }
-  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
-  .chip {
-    font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; color: var(--ink);
-    border: 1px solid var(--line); background: rgba(20,24,34,.85);
-    border-radius: 6px; padding: 5px 9px;
-  }
-  .chip b { color: var(--blue-bright); font-weight: 600; }
-
-  .stage { position: relative; height: 420px; perspective: 1500px; z-index: 1; }
+  /* tap from the bus into the heading */
+  h1::before { content: ""; position: absolute; top: calc(.46em - 1px); right: calc(100% + 12px); width: 28px; border-top: 2px solid var(--wire); }
+  h1::after { content: ""; position: absolute; top: calc(.46em - 5px); right: calc(100% + 34px); width: 10px; height: 10px; border-radius: 50%; background: var(--wire); }
+  .tagline { margin-top: 16px; font-size: 19.5px; line-height: 1.35; font-weight: 500; }
+  .sub { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--ink2); max-width: 470px; }
+  .sub code { font: 13px "B612 Mono", monospace; color: var(--ink); background: var(--paper2); padding: 1px 5px; }
+  .chips { display: flex; gap: 10px; margin-top: 20px; }
+  .chip { white-space: nowrap; font: 12.5px "B612 Mono", monospace; border: 1.5px solid var(--ink); background: var(--paper); padding: 5px 10px; }
+  .chip b { color: var(--wire-text); font-weight: 700; }
   .page {
-    position: absolute; left: 60px; top: 34px; width: 640px;
-    transform: rotateY(-17deg) rotateX(5deg) rotateZ(-1deg);
-    transform-origin: 0% 50%;
-    border-radius: 6px; overflow: hidden;
-    border: 1px solid rgba(255,255,255,.10);
-    box-shadow: 0 40px 90px rgba(0,0,0,.7), 0 0 70px rgba(54,89,217,.28);
-    mask-image: linear-gradient(180deg, #000 72%, rgba(0,0,0,0) 100%);
-    -webkit-mask-image: linear-gradient(180deg, #000 72%, rgba(0,0,0,0) 100%);
+    position: absolute; left: 640px; top: 48px; width: 600px;
+    box-shadow: 0 0 0 1.5px var(--ink), 8px 8px 0 var(--hatch);
   }
   .page img { display: block; width: 100%; }
 </style>
 </head>
 <body>
   <div class="banner">
+    <div class="ruler"></div>
+    <div class="paper"></div>
+    <div class="bus"></div><div class="bus-top"></div>
+    <div class="gnd"><span style="width:20px"></span><span style="width:12px"></span><span style="width:4px"></span></div>
     <div class="copy">
-      <div class="eyebrow"><span class="dot"></span>Personal homepage</div>
-      <h1>Thorsten <span>Weber</span></h1>
-      <p class="tagline">Analytics engineer. <em>Experience, projects and contact</em> on one page.</p>
+      <div class="lbl">Personal homepage</div>
+      <h1>Thorsten Weber</h1>
+      <p class="tagline">Analytics engineer. Work, projects and contact on one page.</p>
       <p class="sub">Plain HTML, CSS and JavaScript in <code>site/</code>. GitHub Actions publishes it on every push to <code>main</code>. Fonts are self-hosted, so the page sends nothing to third parties.</p>
       <div class="chips">
         <span class="chip"><b>8</b> GitHub projects</span>
@@ -116,9 +89,7 @@
         <span class="chip"><b>no</b> build step</span>
       </div>
     </div>
-    <div class="stage">
-      <div class="page"><img src="images/homepage.png" alt=""></div>
-    </div>
+    <div class="page"><img src="images/homepage.png" alt=""></div>
   </div>
 </body>
 </html>
