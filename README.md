@@ -1,3 +1,5 @@
+![Thorsten Weber, personal homepage: analytics engineer, with experience, projects and contact on one static page. Plain HTML, CSS and JavaScript, published by GitHub Actions, no third-party requests. The right side shows the real Projects section of the page](docs/hero-banner.png)
+
 # thorstenweberger.github.io
 
 Personal homepage of Thorsten Weber (English), hosted on [GitHub Pages](https://pages.github.com/).
