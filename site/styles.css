@@ -259,6 +259,15 @@ img { max-width: 100%; }
 .stack { margin-top: 10px; font: 12px/1.6 var(--mono); color: var(--ink2); }
 .more { position: relative; z-index: 1; margin-top: 8px; font-size: 15px; }
 
+/* Project pictograms: inline line drawings of each project's main artifact on the
+   graph paper. Two columns, so the 448-unit drawings keep readable labels. */
+.cards.wide { grid-template-columns: repeat(auto-fill, minmax(min(400px, 100%), 1fr)); }
+.card > .pic.pict { aspect-ratio: auto; padding: 18px 18px 22px; }
+.pict svg { display: block; width: 100%; height: auto; }
+.pict text { font: 700 11px var(--mono); fill: var(--ink); }
+.pict .soft { font-size: 10px; font-weight: 400; fill: var(--ink2); }
+.pict .big { font-family: var(--display); font-size: 26px; font-weight: 700; }
+
 /* ---------- Tables ---------- */
 
 .table-box { position: relative; overflow-x: auto; border: 2px solid var(--ink); }
@@ -329,4 +338,5 @@ img { max-width: 100%; }
   .block { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot-name { font-size: 22px; gap: 8px; }
   .table th, .table td { padding: 10px 12px; }
+  .card > .pic.pict { padding: 10px 8px 12px; }
 }

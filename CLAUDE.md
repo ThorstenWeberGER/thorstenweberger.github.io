@@ -19,15 +19,15 @@ two `ul.cards` groups: "Data and analytics engineering" or "Tools and side proje
 
 1. Read the target repo's `README.md` to learn what it does, the stack, and
    whether it has a live demo.
-2. Pick an image from the repo (a screenshot, diagram or chart). Save it as
-   WebP, at most 960 px wide, in `site/images/`. With no suitable image, use
-   the name plate shown in the comment below.
-3. Add a card at the end of the matching group, copying an existing card:
+2. Add a card at the end of the matching group, copying an existing card:
 
 ```html
 <li class="card">
-  <div class="pic mount"><div class="pic-in"><img src="images/REPO.webp" width="960" height="600" loading="lazy" alt="What the image shows"></div></div>
-  <!-- no image: <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">REPO</span></div></div> -->
+  <div class="pic mount pict" aria-hidden="true">
+    <svg viewBox="0 0 448 150" focusable="false">
+      <!-- pictogram, see step 3 -->
+    </svg>
+  </div>
   <div class="txt">
     <a class="slug" href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">REPO<span class="sr"> on GitHub</span></a>
     <h4 class="what">Project title</h4>
@@ -38,6 +38,11 @@ two `ul.cards` groups: "Data and analytics engineering" or "Tools and side proje
 </li>
 ```
 
+3. Draw the pictogram: the project's main artifact from its README hero banner
+   as a flat line drawing in the 448x150 viewBox. `#161a26` 2px strokes, white
+   fills, one element in wire blue `#7aa2f7`. Labels are `<text>` (B612 Mono
+   via `.pict text`) and use real names from the repo. Copy an existing
+   card's SVG as a start.
 4. Add the repo to the "Repositories" list in the footer.
 5. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
 
