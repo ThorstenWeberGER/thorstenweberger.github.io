@@ -15,4 +15,5 @@ The full license texts sit next to the font files in `site/fonts/`.
 
 The project images in `site/images/` come from Thorsten Weber's own public
 repositories: dbt-training, generate-erd-automatically, dbt_silverscreen,
-Customer_Retention_Program, writing-skills, collaterals-creator and halden6.
+docker-template-dbt-pyspark-airflow, Customer_Retention_Program,
+writing-skills, collaterals-creator and halden6.
