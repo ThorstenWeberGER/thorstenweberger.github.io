@@ -5,7 +5,7 @@ Guidance for Claude Code when working in this repository.
 ## What this repo is
 
 `thorstenweberger.github.io` is Thorsten Weber's personal homepage: one static
-German page, hosted on GitHub Pages. No framework, no build step. Everything
+English page, hosted on GitHub Pages. No framework, no build step. Everything
 served lives in `site/`; `.github/workflows/deploy.yml` publishes that folder
 on every push to `main`.
 
@@ -15,7 +15,7 @@ The design source also lives in the private `ThorstenWeberGER/homepages` repo
 ## Adding a new project
 
 Projects are cards in the `#projects` section of `site/index.html`, in one of
-two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & NEBENPROJEKTE".
+two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & SIDE PROJECTS".
 
 1. Read the target repo's `README.md` to learn what it does, the stack, and
    whether it has a live demo.
@@ -23,12 +23,12 @@ two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & NEBENPROJEKT
 
 ```html
 <div class="card">
-  <h3 class="h3">Projekttitel</h3>
+  <h3 class="h3">Project title</h3>
   <p>
-    Zwei bis drei kurze Sätze auf Deutsch: was das Projekt tut und warum es zählt.
+    Two or three short sentences: what the project does and why it matters.
   </p>
   <p class="card-stack">Tool A · Tool B · Tool C</p>
-  <p class="card-links"><a href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">Code auf GitHub →</a></p>
+  <p class="card-links"><a href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">Code on GitHub →</a></p>
 </div>
 ```
 
@@ -36,7 +36,7 @@ two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & NEBENPROJEKT
 
 ## Writing style for page copy
 
-German, short sentences, no em dashes, no marketing adjectives. Lead with what
+English, short sentences, no em dashes, no marketing adjectives. Lead with what
 something does. Invent no numbers; take them from the project's README.
 
 ## Rules

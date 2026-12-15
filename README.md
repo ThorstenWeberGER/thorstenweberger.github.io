@@ -1,6 +1,6 @@
 # thorstenweberger.github.io
 
-Personal homepage of Thorsten Weber (German), hosted on [GitHub Pages](https://pages.github.com/).
+Personal homepage of Thorsten Weber (English), hosted on [GitHub Pages](https://pages.github.com/).
 
 Live at: https://thorstenweberger.github.io
 
@@ -32,9 +32,9 @@ The CV download buttons are removed until a PDF exists. To bring them back, add 
 <!-- in the header, after </nav> -->
 <a href="assets/cv.pdf" class="btn-solid" download>CV</a>
 <!-- in the contact callout, after the contact-box div -->
-<a href="assets/cv.pdf" class="btn-solid" download>LEBENSLAUF HERUNTERLADEN</a>
+<a href="assets/cv.pdf" class="btn-solid" download>DOWNLOAD CV</a>
 ```
 
 ## History
 
-Until December 2026 this repo held an English Jekyll site (`jekyll-theme-yat`) with one post per project. That version is in the git history.
+Until December 2026 this repo held a Jekyll site (`jekyll-theme-yat`) with one post per project. That version is in the git history.
