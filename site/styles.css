@@ -254,6 +254,20 @@ main {
   display: flex;
   flex-direction: column;
 }
+/* Project pictograms: a flat line drawing of each project's main artifact,
+   full card width above the title. Inline SVG, so they use the page fonts. */
+.card-pic {
+  display: block;
+  width: calc(100% + 2 * var(--space-3));
+  height: auto;
+  aspect-ratio: 448 / 150;
+  margin: calc(-1 * var(--space-3)) calc(-1 * var(--space-3)) var(--space-2);
+  border-bottom: 2px solid var(--border);
+  background: var(--bg);
+}
+.card-pic text { font-family: var(--font-mono); font-size: 11px; font-weight: 600; fill: var(--ink); }
+.card-pic .soft { font-size: 10px; font-weight: 500; fill: var(--ink-soft); }
+.card-pic .big { font-family: var(--font-display); font-size: 26px; font-weight: 900; }
 .card .card-stack {
   margin-top: var(--space-2);
   font-family: var(--font-mono);

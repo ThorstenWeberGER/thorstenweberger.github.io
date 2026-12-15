@@ -32,7 +32,13 @@ two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & SIDE PROJECT
 </div>
 ```
 
-3. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
+3. Add a pictogram as the card's first child, before the `<h3>`: an inline
+   `<svg class="card-pic" viewBox="0 0 448 150" aria-hidden="true" focusable="false">`.
+   Draw the project's main artifact from its README hero banner as a flat
+   line drawing: `#14171c` 2px strokes, white fills, one element in blue
+   `#3659d9`. Labels are `<text>` (IBM Plex Mono via `.card-pic text`) and
+   use real names from the repo. Copy an existing card's SVG as a start.
+4. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
 
 ## Writing style for page copy
 
