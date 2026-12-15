@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f5f7">
+<meta name="description" content="Thorsten Weber, Analytics Engineer: Snowflake, dbt, Python and Power BI. Projects, skills and contact.">
+<title>Thorsten Weber · Analytics Engineer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="logo">
+      <svg width="22" height="18" viewBox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="0" y="9" width="4" height="9" fill="#14171c"/>
+        <rect x="6" y="4" width="4" height="14" fill="#14171c"/>
+        <rect x="12" y="0" width="4" height="18" fill="#14171c"/>
+        <rect x="18" y="6" width="4" height="12" fill="#14171c"/>
+      </svg>
+      THORSTEN
+    </a>
+    <nav class="nav-tabs" id="nav-tabs">
+      <a href="#about" class="tab active" data-section="about">About</a>
+      <a href="#experience" class="tab" data-section="experience">Experience</a>
+      <a href="#projects" class="tab" data-section="projects">Projects</a>
+      <a href="#skills" class="tab" data-section="skills">Skills</a>
+      <a href="#contact" class="tab" data-section="contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-tabs">☰</button>
+  </div>
+</header>
+
+<div class="rail" aria-hidden="true">
+  <div class="rail-line"></div>
+  <div class="rail-dot" data-dot="about"></div>
+  <div class="rail-dot" data-dot="experience"></div>
+  <div class="rail-dot" data-dot="projects"></div>
+  <div class="rail-dot" data-dot="skills"></div>
+  <div class="rail-dot" data-dot="contact"></div>
+</div>
+
+<main id="top">
+
+  <section id="about" class="section">
+    <div class="badge">1</div>
+    <h1 class="h1">ABOUT ME</h1>
+    <p class="lead">
+      Analytics Engineer at a telemedicine startup of about 50 people in Frankfurt.
+      I build and run the entire data infrastructure: from API ingestion through the
+      warehouse to the dashboard that drives a decision, not just shows a number.
+    </p>
+    <p class="lead">
+      Stack: Python/AWS Lambda for ingestion, Snowflake as the warehouse, dbt/SQL for transformation,
+      Power BI and, more and more, self-hosted Superset for visualization. I work in a four-person
+      data team and own the analytics engineering side: modeling, testing strategy, access concepts.
+      I am the contact for every level, from the development team to executive leadership.
+    </p>
+    <p class="lead">
+      How I got here: more than 18 years in Marketing &amp; Sales, about ten of them in Market Insights
+      and Analytics. As the work became more and more data-driven, I trained as an Analytics Engineer
+      at Masterschool. For about two years I have worked full-time in this role.
+    </p>
+    <p class="lead">
+      My standard: solutions that work and are secure. No enterprise overengineering for a small
+      team. I like automating repetitive work, and AI is as natural a part of my day as writing
+      a SQL query.
+    </p>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="badge">2</div>
+    <h2 class="h2">EXPERIENCE</h2>
+
+    <h3 class="h3-sm">CAREER</h3>
+    <div class="timeline">
+      <div class="timeline-row">
+        <div class="timeline-label">Today</div>
+        <div>
+          <strong class="timeline-title">Analytics Engineer (Full Stack)</strong>
+          Data products end to end: Python extraction, dbt models across Bronze, Silver and Gold
+          in Snowflake, reporting in Power BI. I trained the team in dbt with an 8-week program
+          I built myself.
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-label">Training</div>
+        <div>
+          <strong class="timeline-title">Analytics Engineering, Masterschool</strong>
+          Plus: Tableau certification.
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-label">Before</div>
+        <div>
+          <strong class="timeline-title">18+ years in Marketing &amp; Sales</strong>
+          About ten of them in Market Insights and Analytics: built marketing databases, automated
+          reporting, ran market and competitive analysis on large data models. Led project teams
+          of up to twelve people, agile and waterfall.
+        </div>
+      </div>
+    </div>
+
+    <h3 class="h3-sm">CURRENT WORK PROJECTS</h3>
+    <p class="section-intro">A selection. All designed and built by me.</p>
+
+    <div class="card">
+      <h3 class="h3">BI Platform Migration</h3>
+      <p>
+        Built self-hosted Apache Superset as a Power BI replacement: SSO via Microsoft Entra ID,
+        automatic role assignment based on group membership, and a three-tier framework that unifies
+        metrics from the single chart up to the central dbt model.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 class="h3">Semantic Layer for AI Agents</h3>
+      <p>
+        Designed Snowflake Semantic Views so AI agents can query business data directly and reliably.
+        Includes a flexible funnel model for conversion analysis by cohort, time window and
+        demographic breakdown, continuously checked with evaluations.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 class="h3">Data Observability with dbt Elementary</h3>
+      <p>
+        Introduced automated monitoring for dbt errors, warnings and test history. Piloted in a single
+        project, then rolled out to the entire warehouse. The result is a standalone report, refreshed
+        daily.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 class="h3">Conversion Funnel Dashboard</h3>
+      <p>
+        Built a dashboard that compares two user cohorts: line charts, KPIs and a heatmap, with freely
+        selectable cohort length and start points. From prototype to production BI.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 class="h3">Event Tracking Audit</h3>
+      <p>
+        Checked production data against engineering specifications to find tracking gaps in a
+        critical order flow, and delivered a complete instrumentation spec with payload schemas
+        and a versioning strategy.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="badge">3</div>
+    <h2 class="h2">PROJECTS ON GITHUB</h2>
+    <p class="section-intro">Public projects, each with code and a full write-up on GitHub.</p>
+
+    <h3 class="h3-sm">DATA &amp; ANALYTICS ENGINEERING</h3>
+    <div class="card-grid">
+      <div class="card">
+        <h3 class="h3">dbt Training Program</h3>
+        <p>
+          16 modules in three tiers, built and delivered to my data team over eight weeks.
+          With slides, a step-by-step dbt project and trainer guides, so others can run the
+          program too.
+        </p>
+        <p class="card-stack">dbt Core · Snowflake · Slidev · Git</p>
+        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/dbt-training" target="_blank" rel="noopener">Code on GitHub →</a></p>
+      </div>
+
+      <div class="card">
+        <h3 class="h3">ER Diagrams from dbt Constraints</h3>
+        <p>
+          dbt tests define primary and foreign keys once. A Python generator reads the resulting
+          database constraints, detects fact tables and star or snowflake schemas, and draws a
+          Mermaid ER diagram. The documentation no longer goes stale.
+        </p>
+        <p class="card-stack">Python · dbt · Snowflake · SQLAlchemy · Mermaid</p>
+        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/generate-erd-automatically" target="_blank" rel="noopener">Code on GitHub →</a></p>
+      </div>
+
+      <div class="card">
+        <h3 class="h3">ETL Pipeline with dbt, Snowflake &amp; Tableau</h3>
+        <p>
+          Why is a movie theatre company losing money? A medallion pipeline with more than ten tested
+          dbt models turns several messy sources into a single source of truth. The dashboard shows
+          which locations and genres drive the losses.
+        </p>
+        <p class="card-stack">Snowflake · dbt · SQL/Jinja · dbt-expectations · Tableau</p>
+        <p class="card-links">
+          <a href="https://github.com/ThorstenWeberGER/dbt_silverscreen" target="_blank" rel="noopener">Code on GitHub →</a>
+          <a href="https://public.tableau.com/app/profile/thorsten.weber/viz/movie_performance_FY24-25" target="_blank" rel="noopener">Tableau dashboard →</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="h3">Dockerized Data Stack</h3>
+        <p>
+          Spark, dbt, PostgreSQL and Airflow via Docker Compose, wired into VS Code Dev Containers.
+          One command starts the whole stack locally, without any cloud. Secrets live in a
+          .env file outside the code.
+        </p>
+        <p class="card-stack">Docker · PySpark · dbt · PostgreSQL · Airflow</p>
+        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/docker-template-dbt-pyspark-airflow" target="_blank" rel="noopener">Code on GitHub →</a></p>
+      </div>
+
+      <div class="card">
+        <h3 class="h3">Customer Retention Program</h3>
+        <p>
+          A scoring model in PostgreSQL splits the customers of a fictional travel platform into
+          segments. Each segment gets a matching perk. Result: a management summary and a C-level
+          presentation for the rewards program.
+        </p>
+        <p class="card-stack">PostgreSQL · Python (Pandas, scikit-learn) · Tableau</p>
+        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/Customer_Retention_Program" target="_blank" rel="noopener">Code on GitHub →</a></p>
+      </div>
+    </div>
+
+    <h3 class="h3-sm">TOOLS &amp; SIDE PROJECTS</h3>
+    <div class="card-grid">
+      <div class="card">
+        <h3 class="h3">Clear Writing</h3>
+        <p>
+          A Claude Code skill for clear writing that checks its rules instead of only stating them.
+          A Python script scans every draft for concrete violations such as buzzwords, passive voice
+          or unsupported claims. The rules come from about 30 analyzed articles from The Economist,
+          FT, Reuters and HBR.
+        </p>
+        <p class="card-stack">Claude Code Skills · Python</p>
+        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/writing-skills" target="_blank" rel="noopener">Code on GitHub →</a></p>
+      </div>
+
+      <div class="card">
+        <h3 class="h3">Collaterals Creator</h3>
+        <p>
+          Design systems and generator scripts for marketing material. The first system produces
+          LinkedIn carousel PDFs: edit the text, run the script, done. No redrawing in a design tool.
+        </p>
+        <p class="card-stack">Python · PDF generation · Design systems</p>
+        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/collaterals-creator" target="_blank" rel="noopener">Code on GitHub →</a></p>
+      </div>
+
+      <div class="card">
+        <h3 class="h3">Halden 6</h3>
+        <p>
+          A six-voice synthesizer that sounds like the Roland Juno-60, as a single HTML page and as a
+          VST3 plugin for Ableton Live. The sound was measured against about 80 recordings of the
+          original, not tuned by ear.
+        </p>
+        <p class="card-stack">Faust · WebAssembly · JavaScript · JUCE (C++) · Python</p>
+        <p class="card-links">
+          <a href="https://github.com/ThorstenWeberGER/halden6" target="_blank" rel="noopener">Code on GitHub →</a>
+          <a href="https://thorstenweberger.github.io/halden6/" target="_blank" rel="noopener">Play it live →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="badge">4</div>
+    <h2 class="h2">SKILLS</h2>
+
+    <div class="skill-group">
+      <h3 class="h3-sm">DATA &amp; TRANSFORMATION</h3>
+      <p class="mono-list">SQL · dbt · Snowflake · PostgreSQL · Data modeling (medallion architecture) · Testing strategy &amp; data contracts</p>
+    </div>
+    <div class="skill-group">
+      <h3 class="h3-sm">ENGINEERING</h3>
+      <p class="mono-list">Python · AWS Lambda · Git · CI/CD · Docker</p>
+    </div>
+    <div class="skill-group">
+      <h3 class="h3-sm">VISUALIZATION</h3>
+      <p class="mono-list">Power BI · Apache Superset · Tableau (certified) · Streamlit</p>
+    </div>
+    <div class="skill-group">
+      <h3 class="h3-sm">PROJECTS &amp; LEADERSHIP</h3>
+      <p class="mono-list">Led teams of up to 12 · Agile &amp; waterfall · Stakeholders up to C-level · Training &amp; knowledge transfer</p>
+    </div>
+    <div class="skill-group">
+      <h3 class="h3-sm">OTHER</h3>
+      <p class="mono-list">Access concepts &amp; SSO (Entra ID) · Data observability · Analytics for AI agents · AI workflows with Claude Code</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="badge">5</div>
+    <h2 class="h2">CONTACT</h2>
+
+    <div class="callout">
+      <h3 class="h3-sm">HOW TO REACH ME</h3>
+      <div class="contact-box">
+        <a href="https://www.linkedin.com/in/thorweber/" class="contact-link" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/thorweber</a>
+        <a href="https://github.com/ThorstenWeberGER" class="contact-link" target="_blank" rel="noopener">GitHub · github.com/ThorstenWeberGER</a>
+        <a href="https://public.tableau.com/app/profile/thorsten.weber/" class="contact-link" target="_blank" rel="noopener">Tableau Public · thorsten.weber</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button class="contents-pill" id="contents-toggle" aria-expanded="false" aria-controls="contents-menu">☰ CONTENTS</button>
+<nav class="contents-menu" id="contents-menu">
+  <a href="#about" data-section="about">1. About me</a>
+  <a href="#experience" data-section="experience">2. Experience</a>
+  <a href="#projects" data-section="projects">3. Projects on GitHub</a>
+  <a href="#skills" data-section="skills">4. Skills</a>
+  <a href="#contact" data-section="contact">5. Contact</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
