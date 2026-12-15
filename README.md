@@ -8,9 +8,9 @@ Live at: https://thorstenweberger.github.io
 
 ## How it works
 
-Plain HTML, CSS and JavaScript, no build step. Everything under `site/` is the website.
-A GitHub Actions workflow (`.github/workflows/deploy.yml`) publishes `site/` to GitHub Pages on every push to `main`.
-Requires **Settings → Pages → Build and deployment → Source** to be **"GitHub Actions"**.
+The site is plain HTML, CSS and JavaScript, with no build step. Everything under `site/` is the website.
+
+A GitHub Actions workflow (`.github/workflows/deploy.yml`) publishes `site/` to GitHub Pages on every push to `main`. This requires **Settings → Pages → Build and deployment → Source** to be **"GitHub Actions"**.
 
 To preview locally:
 
@@ -23,12 +23,12 @@ python3 -m http.server 8000 --directory site
 
 - `site/index.html`: the whole page (about, experience, GitHub projects, skills, contact)
 - `site/styles.css`, `site/script.js`: design and scroll/menu behaviour
-- `site/fonts/`: self-hosted fonts, so visitors' IPs are not sent to Google (licenses in `site/fonts/OFL-*.txt`)
+- `site/fonts/`: self-hosted fonts, so visitors' IPs do not go to Google (licenses in `site/fonts/OFL-*.txt`)
 - `site/404.html`: shown for old or unknown URLs, links back home
 
-## CV button
+## Bring back the CV buttons
 
-The CV download buttons are removed until a PDF exists. To bring them back, add `site/assets/cv.pdf` and put these back into `site/index.html`:
+The CV download buttons stay off the page until a PDF exists. To bring them back, add `site/assets/cv.pdf` and put these back into `site/index.html`:
 
 ```html
 <!-- in the header, after </nav> -->
