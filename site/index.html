@@ -6,308 +6,395 @@
 <meta name="theme-color" content="#f3f5f7">
 <meta name="description" content="Thorsten Weber, Analytics Engineer: Snowflake, dbt, Python and Power BI. Projects, skills and contact.">
 <title>Thorsten Weber · Analytics Engineer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -4 26 26'%3E%3Cg fill='%23161a26'%3E%3Crect x='0' y='9' width='4' height='9'/%3E%3Crect x='6' y='4' width='4' height='14'/%3E%3Crect x='12' y='0' width='4' height='18'/%3E%3Crect x='18' y='6' width='4' height='12'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip btn small" href="#content">Skip to content</a>
+<div class="ruler" aria-hidden="true"></div>
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <a href="#top" class="logo">
-      <svg width="22" height="18" viewBox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="0" y="9" width="4" height="9" fill="#14171c"/>
-        <rect x="6" y="4" width="4" height="14" fill="#14171c"/>
-        <rect x="12" y="0" width="4" height="18" fill="#14171c"/>
-        <rect x="18" y="6" width="4" height="12" fill="#14171c"/>
+<header class="masthead">
+  <div class="frame sheet">
+    <div class="rail" aria-hidden="true">
+      <svg class="logo" width="26" height="21" viewBox="0 0 22 18" fill="currentColor">
+        <rect x="0" y="9" width="4" height="9"/>
+        <rect x="6" y="4" width="4" height="14"/>
+        <rect x="12" y="0" width="4" height="18"/>
+        <rect x="18" y="6" width="4" height="12"/>
       </svg>
-      THORSTEN
-    </a>
-    <nav class="nav-tabs" id="nav-tabs">
-      <a href="#about" class="tab active" data-section="about">About</a>
-      <a href="#experience" class="tab" data-section="experience">Experience</a>
-      <a href="#projects" class="tab" data-section="projects">Projects</a>
-      <a href="#skills" class="tab" data-section="skills">Skills</a>
-      <a href="#contact" class="tab" data-section="contact">Contact</a>
-    </nav>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-tabs">☰</button>
+    </div>
+    <div class="col bar">
+      <a href="#top" class="wordmark">Thorsten</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about" data-section="about" data-text="About">About</a>
+        <a href="#work" data-section="work" data-text="Work">Work</a>
+        <a href="#projects" data-section="projects" data-text="Projects">Projects</a>
+        <a href="#skills" data-section="skills" data-text="Skills">Skills</a>
+        <a href="#contact" class="btn small" data-section="contact">Contact</a>
+      </nav>
+    </div>
   </div>
 </header>
 
-<div class="rail" aria-hidden="true">
-  <div class="rail-line"></div>
-  <div class="rail-dot" data-dot="about"></div>
-  <div class="rail-dot" data-dot="experience"></div>
-  <div class="rail-dot" data-dot="projects"></div>
-  <div class="rail-dot" data-dot="skills"></div>
-  <div class="rail-dot" data-dot="contact"></div>
-</div>
+<!-- Drawn like a schematic: a bus runs down the left margin, each section heading
+     taps off it, and it ends in a ground symbol above the footer. -->
+<main class="frame" id="top">
+  <span class="bus" aria-hidden="true"></span>
+  <span class="bus-top" aria-hidden="true"></span>
+  <span class="gnd" aria-hidden="true"><span></span><span></span><span></span></span>
 
-<main id="top">
-
-  <section id="about" class="section">
-    <div class="badge">1</div>
-    <h1 class="h1">About me</h1>
-    <p class="lead">
-      I am an analytics engineer at a telemedicine startup of about 50 people in Frankfurt.
-      I build and run its entire data infrastructure, from API ingestion through the warehouse
-      to the dashboards the business uses to make decisions.
-    </p>
-    <p class="lead">
-      The stack is Python on AWS Lambda for ingestion, Snowflake as the warehouse, and dbt and SQL
-      for transformation. For visualization we use Power BI and, increasingly, a self-hosted
-      Apache Superset. I am one of four people on the data team and own the analytics engineering
-      side: data modeling, testing strategy and access control. Stakeholders at every level, from
-      developers to C-level leadership, work with me directly.
-    </p>
-    <p class="lead">
-      I came to this role after more than 18 years in marketing and sales, about ten of them in
-      market insights and analytics. As that work became increasingly data-driven, I trained as an
-      analytics engineer at Masterschool. I have now worked full-time in the role for about two years.
-    </p>
-    <p class="lead">
-      My aim is solutions that work and are secure, without enterprise overengineering for a small
-      team. I like automating repetitive work, and I use AI as routinely as I write SQL.
-    </p>
+  <section class="sheet" id="content">
+    <div class="col hero">
+      <h1 class="h1">Thorsten Weber, analytics engineer.</h1>
+      <p class="lede">
+        I am an analytics engineer at a telemedicine startup of about 50 people in Frankfurt.
+        I build and run its entire data infrastructure, from API ingestion through the warehouse
+        to the dashboards the business uses to make decisions.
+      </p>
+      <div class="buttons">
+        <a class="btn" href="https://www.linkedin.com/in/thorweber/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="#projects">Projects</a>
+      </div>
+      <p class="spec">
+        <span>Ingestion: Python, AWS Lambda</span>
+        <span>Warehouse: Snowflake</span>
+        <span>Transformation: dbt, SQL</span>
+        <span>BI: Power BI, Apache Superset</span>
+      </p>
+    </div>
   </section>
 
-  <section id="experience" class="section">
-    <div class="badge">2</div>
-    <h2 class="h2">Experience</h2>
-
-    <h3 class="h3-sm">Career</h3>
-    <div class="timeline">
-      <div class="timeline-row">
-        <div class="timeline-label">Today</div>
-        <div>
-          <strong class="timeline-title">Analytics engineer, full stack</strong>
-          I own data products end to end: Python extraction, dbt models across the bronze, silver
-          and gold layers in Snowflake, and reporting in Power BI. I also trained the team in dbt
-          with an eight-week program I built myself.
+  <section class="sheet" id="about">
+    <div class="col sec">
+      <h2 class="h2 tap">About me</h2>
+      <div class="split">
+        <div class="prose">
+          <p>
+            The stack is Python on AWS Lambda for ingestion, Snowflake as the warehouse, and dbt and SQL
+            for transformation. For visualization we use Power BI and, increasingly, a self-hosted
+            Apache Superset. I am one of four people on the data team and own the analytics engineering
+            side: data modeling, testing strategy and access control. Stakeholders at every level, from
+            developers to <span class="nowrap">C-level</span> leadership, work with me directly.
+          </p>
+          <p>
+            I came to this role after more than 18 years in marketing and sales, about ten of them in
+            market insights and analytics. As that work became increasingly data-driven, I trained as an
+            analytics engineer at Masterschool. I have now worked full-time in the role for about two years.
+          </p>
+          <p>
+            My aim is solutions that work and are secure, without enterprise overengineering for a small
+            team. I like automating repetitive work, and I use AI as routinely as I write SQL.
+          </p>
+        </div>
+        <div class="mount shot">
+          <div class="table-box">
+            <table class="table">
+              <caption>Career</caption>
+              <thead><tr><th scope="col">When</th><th scope="col">What</th></tr></thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Today</th>
+                  <td>
+                    <strong>Analytics engineer, full stack</strong>
+                    I own data products end to end: Python extraction, dbt models across the bronze, silver
+                    and gold layers in Snowflake, and reporting in Power BI. I also trained the team in dbt
+                    with an eight-week program I built myself.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Training</th>
+                  <td>
+                    <strong>Analytics engineering course, Masterschool</strong>
+                    I also hold a Tableau certification.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Earlier</th>
+                  <td>
+                    <strong>18+ years in marketing and sales</strong>
+                    About ten of those years were in market insights and analytics. I built marketing
+                    databases, automated reporting and ran market and competitive analysis on large data
+                    models. I led project teams of up to twelve people, using both agile and waterfall methods.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
-      <div class="timeline-row">
-        <div class="timeline-label">Training</div>
-        <div>
-          <strong class="timeline-title">Analytics engineering course, Masterschool</strong>
-          I also hold a Tableau certification.
+    </div>
+  </section>
+
+  <section class="sheet" id="work">
+    <div class="col sec">
+      <h2 class="h2 tap">Work projects</h2>
+      <p class="intro">A selection of projects I designed and built myself.</p>
+      <ul class="cards">
+        <li class="card">
+          <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">bi-migration</span></div></div>
+          <div class="txt">
+            <h3 class="title">BI platform migration</h3>
+            <p class="desc">
+              I set up a self-hosted Apache Superset to replace Power BI. Users sign in with single sign-on
+              through Microsoft Entra ID and get their roles automatically from their group membership.
+              A three-tier framework keeps metric definitions consistent, from the individual chart up to
+              the central dbt model.
+            </p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">semantic-layer</span></div></div>
+          <div class="txt">
+            <h3 class="title">Semantic layer for AI agents</h3>
+            <p class="desc">
+              AI agents query business data directly and reliably through Snowflake Semantic Views that
+              I designed. The views include a flexible funnel model for conversion analysis by cohort,
+              time window and demographic group. Ongoing evaluations check the results.
+            </p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">observability</span></div></div>
+          <div class="txt">
+            <h3 class="title">Data observability with dbt Elementary</h3>
+            <p class="desc">
+              I introduced automated monitoring of dbt errors, warnings and test history. After a pilot in
+              one project, it now covers the entire warehouse. The output is a standalone report that
+              refreshes daily.
+            </p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">funnel-dashboard</span></div></div>
+          <div class="txt">
+            <h3 class="title">Conversion funnel dashboard</h3>
+            <p class="desc">
+              This dashboard compares two user cohorts with line charts, KPIs and a heatmap. Users can
+              freely choose the cohort length and starting points. I took it from the first prototype to
+              the production BI version.
+            </p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">tracking-audit</span></div></div>
+          <div class="txt">
+            <h3 class="title">Event tracking audit</h3>
+            <p class="desc">
+              I checked production data against the engineering specifications to uncover tracking gaps
+              in a critical order flow. I then delivered a complete instrumentation specification with
+              payload schemas and a versioning strategy.
+            </p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sheet" id="projects">
+    <div class="col sec">
+      <h2 class="h2 tap">Projects on GitHub</h2>
+      <p class="intro">Public projects, each with its code and a full write-up on GitHub.</p>
+
+      <h3 class="h3">Data and analytics engineering</h3>
+      <ul class="cards">
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/dbt-training.webp" width="960" height="686" loading="lazy" alt="Mind map of the dbt training modules"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/dbt-training" target="_blank" rel="noopener">dbt-training<span class="sr"> on GitHub</span></a>
+            <h4 class="what">dbt training program</h4>
+            <p class="desc">
+              This 16-module dbt course has three tiers. I built it and taught it to my data team over
+              eight weeks. It includes slides, a dbt project that participants complete step by step,
+              and trainer guides, so others can run the course too.
+            </p>
+            <p class="stack">dbt Core · Snowflake · Slidev · Git</p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/erd.webp" width="530" height="466" loading="lazy" alt="Entity-relationship diagram drawn from dbt constraints"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/generate-erd-automatically" target="_blank" rel="noopener">generate-erd-automatically<span class="sr"> on GitHub</span></a>
+            <h4 class="what">ER diagrams from dbt constraints</h4>
+            <p class="desc">
+              dbt tests define primary and foreign keys once. A Python generator reads the resulting
+              database constraints, detects fact tables and star or snowflake schemas, and draws a
+              Mermaid entity-relationship diagram. When the schema changes, the diagram changes with it.
+            </p>
+            <p class="stack">Python · dbt · Snowflake · SQLAlchemy · Mermaid</p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/silverscreen.webp" width="960" height="700" loading="lazy" alt="Chart of profit margin by movie genre"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/dbt_silverscreen" target="_blank" rel="noopener">dbt_silverscreen<span class="sr"> on GitHub</span></a>
+            <h4 class="what">ETL pipeline with dbt, Snowflake and Tableau</h4>
+            <p class="desc">
+              Why is a movie theatre company losing money? A medallion pipeline with more than ten tested
+              dbt models combines several inconsistent sources into a single source of truth. A Tableau
+              dashboard then shows which locations and genres drive the losses.
+            </p>
+            <p class="stack">Snowflake · dbt · SQL/Jinja · dbt-expectations · Tableau</p>
+            <p class="more"><a href="https://public.tableau.com/app/profile/thorsten.weber/viz/movie_performance_FY24-25" target="_blank" rel="noopener">Tableau dashboard →</a></p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">docker-template-<wbr>dbt-pyspark-<wbr>airflow</span></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/docker-template-dbt-pyspark-airflow" target="_blank" rel="noopener">docker-template-<wbr>dbt-pyspark-<wbr>airflow<span class="sr"> on GitHub</span></a>
+            <h4 class="what">Dockerized data stack</h4>
+            <p class="desc">
+              This project runs Spark, dbt, PostgreSQL and Airflow locally with Docker Compose, connected
+              to VS Code Dev Containers. One command starts the whole stack on a laptop, independent of
+              any cloud provider. Secrets stay in a .env file outside the code.
+            </p>
+            <p class="stack">Docker · PySpark · dbt · PostgreSQL · Airflow</p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/retention.webp" width="788" height="384" loading="lazy" alt="Bar chart of users per customer group"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/Customer_Retention_Program" target="_blank" rel="noopener">Customer_Retention_<wbr>Program<span class="sr"> on GitHub</span></a>
+            <h4 class="what">Customer retention program</h4>
+            <p class="desc">
+              A scoring model in PostgreSQL splits the customers of a fictional travel platform into
+              segments, and each segment gets a matching perk. I presented the resulting rewards program
+              in a management summary and a <span class="nowrap">C-level</span> deck.
+            </p>
+            <p class="stack">PostgreSQL · Python (Pandas, scikit-learn) · Tableau</p>
+          </div>
+        </li>
+      </ul>
+
+      <h3 class="h3">Tools and side projects</h3>
+      <ul class="cards">
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/clear-writing.webp" width="960" height="420" loading="lazy" alt="Clear-writing banner: Slop doesn't ship"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/writing-skills" target="_blank" rel="noopener">writing-skills<span class="sr"> on GitHub</span></a>
+            <h4 class="what">Clear-writing skill for Claude Code</h4>
+            <p class="desc">
+              Most writing guides give advice. This skill also enforces it: a Python script checks every
+              draft for concrete violations such as buzzwords, passive voice and unsupported claims.
+              I derived the rules from about 30 articles in The Economist, the FT, Reuters and HBR.
+            </p>
+            <p class="stack">Claude Code Skills · Python</p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/collaterals.webp" width="960" height="448" loading="lazy" alt="Collaterals creator banner: Edit the code, not the canvas"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/collaterals-creator" target="_blank" rel="noopener">collaterals-creator<span class="sr"> on GitHub</span></a>
+            <h4 class="what">Collaterals creator</h4>
+            <p class="desc">
+              This repo holds design systems and generator scripts for marketing material. The first
+              system produces LinkedIn carousel PDFs. To change a deck, you edit the text and rerun the
+              script instead of redrawing the slides.
+            </p>
+            <p class="stack">Python · PDF generation · Design systems</p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="pic mount"><div class="pic-in"><img src="images/halden6.webp" width="960" height="683" loading="lazy" alt="Halden 6 synthesizer panel with keyboard"></div></div>
+          <div class="txt">
+            <a class="slug" href="https://github.com/ThorstenWeberGER/halden6" target="_blank" rel="noopener">halden6<span class="sr"> on GitHub</span></a>
+            <h4 class="what">Halden 6</h4>
+            <p class="desc">
+              This six-voice synthesizer sounds like the Roland Juno-60. It runs as a single HTML page and
+              as a VST3 plugin for Ableton Live. Instead of tuning it by ear, I fitted its filter, envelope
+              and chorus to about 80 recordings of a real Juno-60.
+            </p>
+            <p class="stack">Faust · WebAssembly · JavaScript · JUCE (C++) · Python</p>
+            <p class="more"><a href="https://thorstenweberger.github.io/halden6/" target="_blank" rel="noopener">Play it live →</a></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sheet" id="skills">
+    <div class="col sec">
+      <h2 class="h2 tap">Skills</h2>
+      <div class="table-box">
+        <table class="table">
+          <thead><tr><th scope="col">Area</th><th scope="col">Skills</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Data and transformation</th><td>SQL · dbt · Snowflake · PostgreSQL · Data modeling (medallion architecture) · Testing strategy and data contracts</td></tr>
+            <tr><th scope="row">Engineering</th><td>Python · AWS Lambda · Git · CI/CD · Docker</td></tr>
+            <tr><th scope="row">Visualization</th><td>Power BI · Apache Superset · Tableau (certified) · Streamlit</td></tr>
+            <tr><th scope="row">Projects and leadership</th><td>Project lead for teams of up to 12 · Agile and waterfall · Stakeholder management up to <span class="nowrap">C-level</span> · Training and knowledge transfer</td></tr>
+            <tr><th scope="row">Other</th><td>Access control and SSO (Entra ID) · Data observability · Analytics for AI agents · AI workflows with Claude Code</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet" id="contact">
+    <div class="col band-wrap">
+      <div class="band tapbox">
+        <div class="band-text">
+          <h2 class="band-h">How to reach me</h2>
+          <p>Send me a message on LinkedIn. My code is on GitHub and my dashboards are on Tableau Public.</p>
+        </div>
+        <div class="buttons">
+          <a class="btn wire" href="https://www.linkedin.com/in/thorweber/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/ThorstenWeberGER" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="https://public.tableau.com/app/profile/thorsten.weber/" target="_blank" rel="noopener">Tableau Public</a>
         </div>
       </div>
-      <div class="timeline-row">
-        <div class="timeline-label">Earlier</div>
-        <div>
-          <strong class="timeline-title">18+ years in marketing and sales</strong>
-          About ten of those years were in market insights and analytics. I built marketing
-          databases, automated reporting and ran market and competitive analysis on large data
-          models. I led project teams of up to twelve people, using both agile and waterfall methods.
-        </div>
-      </div>
-    </div>
-
-    <h3 class="h3-sm">Current work projects</h3>
-    <p class="section-intro">A selection of projects I designed and built myself.</p>
-
-    <div class="card">
-      <h3 class="h3">BI platform migration</h3>
-      <p>
-        I set up a self-hosted Apache Superset to replace Power BI. Users sign in with single sign-on
-        through Microsoft Entra ID and get their roles automatically from their group membership.
-        A three-tier framework keeps metric definitions consistent, from the individual chart up to
-        the central dbt model.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3 class="h3">Semantic layer for AI agents</h3>
-      <p>
-        AI agents query business data directly and reliably through Snowflake Semantic Views that
-        I designed. The views include a flexible funnel model for conversion analysis by cohort,
-        time window and demographic group. Ongoing evaluations check the results.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3 class="h3">Data observability with dbt Elementary</h3>
-      <p>
-        I introduced automated monitoring of dbt errors, warnings and test history. After a pilot in
-        one project, it now covers the entire warehouse. The output is a standalone report that
-        refreshes daily.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3 class="h3">Conversion funnel dashboard</h3>
-      <p>
-        This dashboard compares two user cohorts with line charts, KPIs and a heatmap. Users can
-        freely choose the cohort length and starting points. I took it from the first prototype to
-        the production BI version.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3 class="h3">Event tracking audit</h3>
-      <p>
-        I checked production data against the engineering specifications to uncover tracking gaps
-        in a critical order flow. I then delivered a complete instrumentation specification with
-        payload schemas and a versioning strategy.
-      </p>
     </div>
   </section>
-
-  <section id="projects" class="section">
-    <div class="badge">3</div>
-    <h2 class="h2">Projects on GitHub</h2>
-    <p class="section-intro">Public projects, each with its code and a full write-up on GitHub.</p>
-
-    <h3 class="h3-sm">Data and analytics engineering</h3>
-    <div class="card-grid">
-      <div class="card">
-        <h3 class="h3">dbt training program</h3>
-        <p>
-          This 16-module dbt course has three tiers. I built it and taught it to my data team over
-          eight weeks. It includes slides, a dbt project that participants complete step by step,
-          and trainer guides, so others can run the course too.
-        </p>
-        <p class="card-stack">dbt Core · Snowflake · Slidev · Git</p>
-        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/dbt-training" target="_blank" rel="noopener">Code on GitHub →</a></p>
-      </div>
-
-      <div class="card">
-        <h3 class="h3">ER diagrams from dbt constraints</h3>
-        <p>
-          dbt tests define primary and foreign keys once. A Python generator reads the resulting
-          database constraints, detects fact tables and star or snowflake schemas, and draws a
-          Mermaid entity-relationship diagram. When the schema changes, the diagram changes with it.
-        </p>
-        <p class="card-stack">Python · dbt · Snowflake · SQLAlchemy · Mermaid</p>
-        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/generate-erd-automatically" target="_blank" rel="noopener">Code on GitHub →</a></p>
-      </div>
-
-      <div class="card">
-        <h3 class="h3">ETL pipeline with dbt, Snowflake and Tableau</h3>
-        <p>
-          Why is a movie theatre company losing money? A medallion pipeline with more than ten tested
-          dbt models combines several inconsistent sources into a single source of truth. A Tableau
-          dashboard then shows which locations and genres drive the losses.
-        </p>
-        <p class="card-stack">Snowflake · dbt · SQL/Jinja · dbt-expectations · Tableau</p>
-        <p class="card-links">
-          <a href="https://github.com/ThorstenWeberGER/dbt_silverscreen" target="_blank" rel="noopener">Code on GitHub →</a>
-          <a href="https://public.tableau.com/app/profile/thorsten.weber/viz/movie_performance_FY24-25" target="_blank" rel="noopener">Tableau dashboard →</a>
-        </p>
-      </div>
-
-      <div class="card">
-        <h3 class="h3">Dockerized data stack</h3>
-        <p>
-          This project runs Spark, dbt, PostgreSQL and Airflow locally with Docker Compose, connected
-          to VS Code Dev Containers. One command starts the whole stack on a laptop, independent of
-          any cloud provider. Secrets stay in a .env file outside the code.
-        </p>
-        <p class="card-stack">Docker · PySpark · dbt · PostgreSQL · Airflow</p>
-        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/docker-template-dbt-pyspark-airflow" target="_blank" rel="noopener">Code on GitHub →</a></p>
-      </div>
-
-      <div class="card">
-        <h3 class="h3">Customer retention program</h3>
-        <p>
-          A scoring model in PostgreSQL splits the customers of a fictional travel platform into
-          segments, and each segment gets a matching perk. I presented the resulting rewards program
-          in a management summary and a C-level deck.
-        </p>
-        <p class="card-stack">PostgreSQL · Python (Pandas, scikit-learn) · Tableau</p>
-        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/Customer_Retention_Program" target="_blank" rel="noopener">Code on GitHub →</a></p>
-      </div>
-    </div>
-
-    <h3 class="h3-sm">Tools and side projects</h3>
-    <div class="card-grid">
-      <div class="card">
-        <h3 class="h3">Clear-writing skill for Claude Code</h3>
-        <p>
-          Most writing guides give advice. This skill also enforces it: a Python script checks every
-          draft for concrete violations such as buzzwords, passive voice and unsupported claims.
-          I derived the rules from about 30 articles in The Economist, the FT, Reuters and HBR.
-        </p>
-        <p class="card-stack">Claude Code Skills · Python</p>
-        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/writing-skills" target="_blank" rel="noopener">Code on GitHub →</a></p>
-      </div>
-
-      <div class="card">
-        <h3 class="h3">Collaterals creator</h3>
-        <p>
-          This repo holds design systems and generator scripts for marketing material. The first
-          system produces LinkedIn carousel PDFs. To change a deck, you edit the text and rerun the
-          script instead of redrawing the slides.
-        </p>
-        <p class="card-stack">Python · PDF generation · Design systems</p>
-        <p class="card-links"><a href="https://github.com/ThorstenWeberGER/collaterals-creator" target="_blank" rel="noopener">Code on GitHub →</a></p>
-      </div>
-
-      <div class="card">
-        <h3 class="h3">Halden 6</h3>
-        <p>
-          This six-voice synthesizer sounds like the Roland Juno-60. It runs as a single HTML page and
-          as a VST3 plugin for Ableton Live. Instead of tuning it by ear, I fitted its filter, envelope
-          and chorus to about 80 recordings of a real Juno-60.
-        </p>
-        <p class="card-stack">Faust · WebAssembly · JavaScript · JUCE (C++) · Python</p>
-        <p class="card-links">
-          <a href="https://github.com/ThorstenWeberGER/halden6" target="_blank" rel="noopener">Code on GitHub →</a>
-          <a href="https://thorstenweberger.github.io/halden6/" target="_blank" rel="noopener">Play it live →</a>
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills" class="section">
-    <div class="badge">4</div>
-    <h2 class="h2">Skills</h2>
-
-    <div class="skill-group">
-      <h3 class="h3-sm">Data and transformation</h3>
-      <p class="mono-list">SQL · dbt · Snowflake · PostgreSQL · Data modeling (medallion architecture) · Testing strategy and data contracts</p>
-    </div>
-    <div class="skill-group">
-      <h3 class="h3-sm">Engineering</h3>
-      <p class="mono-list">Python · AWS Lambda · Git · CI/CD · Docker</p>
-    </div>
-    <div class="skill-group">
-      <h3 class="h3-sm">Visualization</h3>
-      <p class="mono-list">Power BI · Apache Superset · Tableau (certified) · Streamlit</p>
-    </div>
-    <div class="skill-group">
-      <h3 class="h3-sm">Projects and leadership</h3>
-      <p class="mono-list">Project lead for teams of up to 12 · Agile and waterfall · Stakeholder management up to C-level · Training and knowledge transfer</p>
-    </div>
-    <div class="skill-group">
-      <h3 class="h3-sm">Other</h3>
-      <p class="mono-list">Access control and SSO (Entra ID) · Data observability · Analytics for AI agents · AI workflows with Claude Code</p>
-    </div>
-  </section>
-
-  <section id="contact" class="section">
-    <div class="badge">5</div>
-    <h2 class="h2">Contact</h2>
-
-    <div class="callout">
-      <h3 class="h3-sm">How to reach me</h3>
-      <div class="contact-box">
-        <a href="https://www.linkedin.com/in/thorweber/" class="contact-link" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/thorweber</a>
-        <a href="https://github.com/ThorstenWeberGER" class="contact-link" target="_blank" rel="noopener">GitHub · github.com/ThorstenWeberGER</a>
-        <a href="https://public.tableau.com/app/profile/thorsten.weber/" class="contact-link" target="_blank" rel="noopener">Tableau Public · thorsten.weber</a>
-      </div>
-    </div>
-  </section>
-
 </main>
 
-<button class="contents-pill" id="contents-toggle" aria-expanded="false" aria-controls="contents-menu">☰ CONTENTS</button>
-<nav class="contents-menu" id="contents-menu">
-  <a href="#about" data-section="about">1. About me</a>
-  <a href="#experience" data-section="experience">2. Experience</a>
-  <a href="#projects" data-section="projects">3. Projects on GitHub</a>
-  <a href="#skills" data-section="skills">4. Skills</a>
-  <a href="#contact" data-section="contact">5. Contact</a>
-</nav>
+<footer class="frame sheet site-foot">
+  <div class="col block">
+    <div class="cell">
+      <div class="lbl">Profile</div>
+      <div class="foot-name">
+        <svg width="20" height="16" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true">
+          <rect x="0" y="9" width="4" height="9"/>
+          <rect x="6" y="4" width="4" height="14"/>
+          <rect x="12" y="0" width="4" height="18"/>
+          <rect x="18" y="6" width="4" height="12"/>
+        </svg>
+        Thorsten
+      </div>
+      <div class="small dim">Thorsten Weber, analytics engineer in Frankfurt</div>
+    </div>
+    <div class="cell">
+      <div class="lbl">Links</div>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/thorweber/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/ThorstenWeberGER" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://public.tableau.com/app/profile/thorsten.weber/" target="_blank" rel="noopener">Tableau Public</a>
+      </div>
+    </div>
+    <div class="cell">
+      <div class="lbl">Live</div>
+      <a href="https://thorstenweberger.github.io/halden6/" target="_blank" rel="noopener">Halden 6 in the browser</a>
+      <a href="https://public.tableau.com/app/profile/thorsten.weber/viz/movie_performance_FY24-25" target="_blank" rel="noopener">Silverscreen dashboard</a>
+    </div>
+    <div class="cell">
+      <div class="lbl">Repositories</div>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/dbt-training" target="_blank" rel="noopener">dbt-training</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/generate-erd-automatically" target="_blank" rel="noopener">generate-erd-<wbr>automatically</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/dbt_silverscreen" target="_blank" rel="noopener">dbt_<wbr>silverscreen</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/docker-template-dbt-pyspark-airflow" target="_blank" rel="noopener">docker-template-<wbr>dbt-pyspark-<wbr>airflow</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/Customer_Retention_Program" target="_blank" rel="noopener">Customer_<wbr>Retention_<wbr>Program</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/writing-skills" target="_blank" rel="noopener">writing-skills</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/collaterals-creator" target="_blank" rel="noopener">collaterals-creator</a>
+      <a class="repo" href="https://github.com/ThorstenWeberGER/halden6" target="_blank" rel="noopener">halden6</a>
+    </div>
+    <div class="cell wide">
+      <div class="lbl">Notice</div>
+      <p class="notice">
+        Static page without cookies, tracking or third-party requests. Fonts: Barlow, Barlow Condensed
+        and B612 Mono, under the SIL Open Font License. Product names are trademarks of their owners and
+        appear here only to identify them.
+      </p>
+    </div>
+  </div>
+</footer>
 
 <script src="script.js"></script>
 </body>

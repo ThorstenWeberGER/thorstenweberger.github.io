@@ -1,44 +1,40 @@
-// Scrollspy: highlight active nav tab, rail dot and contents-menu entry
-const sections = document.querySelectorAll('.section');
-const tabs = document.querySelectorAll('.tab');
-const dots = document.querySelectorAll('.rail-dot');
-const contentsLinks = document.querySelectorAll('.contents-menu a');
+// Scrollspy: mark the nav link of the section currently in view.
+(() => {
+  const links = [...document.querySelectorAll('.nav a[data-section]')];
+  const sections = links
+    .map((a) => document.getElementById(a.dataset.section))
+    .filter(Boolean);
+  if (!sections.length) return;
 
-function setActive(id) {
-  tabs.forEach(t => t.classList.toggle('active', t.dataset.section === id));
-  dots.forEach(d => d.classList.toggle('active', d.dataset.dot === id));
-  contentsLinks.forEach(l => l.classList.toggle('active', l.dataset.section === id));
-}
+  let queued = false;
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      setActive(entry.target.id);
+  function update() {
+    queued = false;
+    const line = window.innerHeight * 0.4;
+    let current = null; // none while the hero is in view
+    for (const s of sections) {
+      if (s.getBoundingClientRect().top <= line) current = s.id;
     }
-  });
-}, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
+    const atBottom =
+      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    if (atBottom) current = sections[sections.length - 1].id;
 
-sections.forEach(s => observer.observe(s));
+    for (const a of links) {
+      const on = a.dataset.section === current;
+      a.classList.toggle('is-current', on);
+      if (on) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
+    }
+  }
 
-// A short last section never reaches the detection band: mark it active at the page bottom
-window.addEventListener('scroll', () => {
-  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-  if (atBottom && sections.length) setActive(sections[sections.length - 1].id);
-}, { passive: true });
+  function queue() {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(update);
+    }
+  }
 
-// Open/close helper for the two menus, keeps aria-expanded in sync
-function bindMenu(toggle, menu, links) {
-  if (!toggle || !menu) return;
-  const setOpen = open => {
-    menu.classList.toggle('open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-  };
-  toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
-  links.forEach(link => link.addEventListener('click', () => setOpen(false)));
-}
-
-// Sticky "CONTENTS" pill toggle (mobile)
-bindMenu(document.getElementById('contents-toggle'), document.getElementById('contents-menu'), contentsLinks);
-
-// Mobile nav toggle
-bindMenu(document.getElementById('menu-toggle'), document.getElementById('nav-tabs'), tabs);
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  update();
+})();

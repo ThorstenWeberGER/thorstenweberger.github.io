@@ -15,24 +15,31 @@ The design source also lives in the private `ThorstenWeberGER/homepages` repo
 ## Adding a new project
 
 Projects are cards in the `#projects` section of `site/index.html`, in one of
-two `.card-grid` groups: "DATA & ANALYTICS ENGINEERING" or "TOOLS & SIDE PROJECTS".
+two `ul.cards` groups: "Data and analytics engineering" or "Tools and side projects".
 
 1. Read the target repo's `README.md` to learn what it does, the stack, and
    whether it has a live demo.
-2. Add a card at the top of the matching group, copying an existing card:
+2. Pick an image from the repo (a screenshot, diagram or chart). Save it as
+   WebP, at most 960 px wide, in `site/images/`. With no suitable image, use
+   the name plate shown in the comment below.
+3. Add a card at the end of the matching group, copying an existing card:
 
 ```html
-<div class="card">
-  <h3 class="h3">Project title</h3>
-  <p>
-    Two or three short sentences: what the project does and why it matters.
-  </p>
-  <p class="card-stack">Tool A · Tool B · Tool C</p>
-  <p class="card-links"><a href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">Code on GitHub →</a></p>
-</div>
+<li class="card">
+  <div class="pic mount"><div class="pic-in"><img src="images/REPO.webp" width="960" height="600" loading="lazy" alt="What the image shows"></div></div>
+  <!-- no image: <div class="pic mount" aria-hidden="true"><div class="pic-in"><span class="plate">REPO</span></div></div> -->
+  <div class="txt">
+    <a class="slug" href="https://github.com/ThorstenWeberGER/REPO" target="_blank" rel="noopener">REPO<span class="sr"> on GitHub</span></a>
+    <h4 class="what">Project title</h4>
+    <p class="desc">Two or three short sentences: what the project does and why it matters.</p>
+    <p class="stack">Tool A · Tool B · Tool C</p>
+    <!-- optional live link: <p class="more"><a href="URL" target="_blank" rel="noopener">Play it live →</a></p> -->
+  </div>
+</li>
 ```
 
-3. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
+4. Add the repo to the "Repositories" list in the footer.
+5. Verify the repo link exists (`git ls-remote https://github.com/ThorstenWeberGER/REPO HEAD`).
 
 ## Writing style for page copy
 
