@@ -326,6 +326,32 @@ img { max-width: 100%; }
 .repo { font: 13px/1.6 var(--mono); color: var(--ink); overflow-wrap: anywhere; }
 .notice { max-width: 70em; font-size: 13px; line-height: 1.55; color: var(--ink2); }
 
+/* Pictograms draw themselves when they scroll into view (script.js adds .draw-on) */
+.draw-on .pict.on svg * {
+  transition: stroke-dashoffset .9s cubic-bezier(.4, 0, .2, 1) var(--d, 0s),
+              fill-opacity .5s ease calc(var(--d, 0s) + .45s),
+              opacity .5s ease var(--d, 0s);
+}
+.draw-on .pict:not(.on) svg :not(text) { fill-opacity: 0; }
+.draw-on .pict:not(.on) svg text { opacity: 0; }
+.draw-on .pict.on svg .dw-line { stroke-dashoffset: 0 !important; }
+
+/* Signal on the bus: the wire darkens down to the reading line and each tap it passes lights up */
+.bus-lit { position: absolute; top: 0; left: var(--bus-x); height: 0; border-left: 2px solid var(--wire-text); pointer-events: none; }
+.bus-pulse {
+  position: absolute; top: -6px; left: calc(var(--bus-x) - 5px);
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--wire-text); box-shadow: 0 0 0 3px var(--paper);
+  pointer-events: none; will-change: transform;
+}
+.tap::before, .tap::after, .tapbox::before, .tapbox::after, .gnd > span { transition: border-color .3s, background-color .3s; }
+.tap.lit::before, .tapbox.lit::before { border-top-color: var(--wire-text); }
+.tap.lit::after, .tapbox.lit::after { background: var(--wire-text); }
+.grounded .gnd > span { border-top-color: var(--wire-text); }
+@media (prefers-reduced-motion: reduce) {
+  .tap::before, .tap::after, .tapbox::before, .tapbox::after, .gnd > span { transition: none; }
+}
+
 /* ---------- Narrow screens ---------- */
 
 @media (max-width: 760px) {
